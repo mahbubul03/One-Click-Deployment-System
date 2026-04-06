@@ -1,10 +1,10 @@
-# 🚀 One-Click Python Deployment System
+# One-Click Python Deployment System
 
 A fully automated deployment system that allows you to deploy, update, and run Python applications on a remote machine with a single command.
 
 ---
 
-## 📖 Overview
+## Overview
 
 This system enables a **Controller PC** to deploy code to a **Target PC** over SSH. It automatically:
 
@@ -17,7 +17,7 @@ This system enables a **Controller PC** to deploy code to a **Target PC** over S
 
 ---
 
-## 🎯 Key Features
+## Key Features
 
 * ⚡ One-command deployment
 * 🔁 Auto-deploy on file changes (watch mode)
@@ -29,7 +29,7 @@ This system enables a **Controller PC** to deploy code to a **Target PC** over S
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 Controller PC (deploy.py)
@@ -46,7 +46,7 @@ Target PC (OpenSSH Server)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 deploy-system/
@@ -62,7 +62,7 @@ deploy-system/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 Edit the following in `deploy.py`:
 
@@ -81,7 +81,7 @@ PYTHON_PATH  = "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\py
 
 ---
 
-## 🖥️ Target PC Setup (Windows)
+## Target PC Setup (Windows)
 
 ### 1. Install OpenSSH Server
 
@@ -119,15 +119,15 @@ ssh user@192.168.0.172
 
 ---
 
-## ▶️ Usage
+## Usage
 
-### 🔹 Manual Deployment
+### Manual Deployment
 
 ```bash
 python deploy.py
 ```
 
-### 🔹 Watch Mode (Auto Deploy on Changes)
+### Watch Mode (Auto Deploy on Changes)
 
 ```bash
 python deploy.py --watch
@@ -135,7 +135,7 @@ python deploy.py --watch
 
 ---
 
-## 🔄 Deployment Workflow
+##  Deployment Workflow
 
 When you run `deploy.py`:
 
@@ -154,7 +154,7 @@ When you run `deploy.py`:
 
 ---
 
-## 📦 Dependency Management
+##  Dependency Management
 
 Handled automatically by `launcher.py`:
 
@@ -166,7 +166,7 @@ If installation fails, execution stops.
 
 ---
 
-## 🚀 Auto-Start on Boot
+##  Auto-Start on Boot
 
 The system registers a **Windows Scheduled Task**:
 
@@ -177,7 +177,7 @@ The system registers a **Windows Scheduled Task**:
 
 ---
 
-## 📝 Logging
+## Logging
 
 Logs are stored in:
 
@@ -193,7 +193,7 @@ Includes:
 
 ---
 
-## 🌡️ Example Application
+## Example Application
 
 The sample app (`main.py`) fetches temperature data:
 
@@ -204,50 +204,22 @@ Example output:
 
 ```
 [2026-04-06 12:00:00] Temp: 30 C
-```
 
 ---
 
-## ⚠️ Error Handling
-
-* SSH fallback (key → password)
-* Retry logic for file operations
-* Network timeout handling
-* Dependency failure detection
-
----
-
-## 🔒 Security Notes
-
-* Prefer SSH keys over passwords
-* Restrict SSH access (firewall rules)
-* Use within trusted networks (LAN)
-
----
-
-## 🚀 Future Improvements
-
-* 🌐 Web dashboard
-* 📦 Docker support
-* 🔁 Rollback system
-* 📡 Multi-device deployment
-* 🔐 Encrypted credential storage
-
----
-
-## ✅ Summary
+##  Summary
 
 This system provides:
 
-* ⚡ One-click deployment
-* 🔁 Automatic updates
-* 🧠 Smart file tracking
-* 🔐 Secure remote execution
-* 🚀 Auto-start on reboot
+*  One-click deployment
+*  Automatic updates
+*  Smart file tracking
+*  Secure remote execution
+*  Auto-start on reboot
 
 ---
 
-## 📌 Requirements
+## Requirements
 
 * Python 3.x
 * `paramiko`
@@ -259,16 +231,3 @@ Install dependencies:
 pip install paramiko
 ```
 
----
-
-## 👨‍💻 Author
-
-Built for fast, reliable internal deployment over LAN.
-
----
-
-## 📄 License
-
-MIT License (or your preferred license)
-
----
