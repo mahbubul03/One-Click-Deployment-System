@@ -67,9 +67,9 @@ deploy-system/
 Edit the following in `deploy.py`:
 
 ```python
-HOST         = "192.168.0.172"
-USERNAME     = "user"
-PASSWORD     = "23001"
+HOST         = "TargetPC_IP"
+USERNAME     = "TargetPC_USERNAME"
+PASSWORD     = "TargetPC_PASSWORD"
 KEY_PATH     = "~/.ssh/id_rsa"
 
 LOCAL_DIR    = "project"
